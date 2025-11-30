@@ -1,0 +1,34 @@
+.features {
+    padding: 40px;
+  }
+  
+  .features h2 {
+    font-size: 28px;
+    border-bottom: 3px solid #e63946;
+    display: inline-block;
+    margin-bottom: 20px;
+  }
+  
+  .cards {
+    display: flex;
+    gap: 30px;
+  }
+  
+  .card {
+    flex: 1;
+  }
+  
+  .card img {
+    width: 50%;
+    border-radius: 8px;
+  }
+  
+  .card button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: 1px solid #e63946;
+    background: transparent;
+    color: #e63946;
+    cursor: pointer;
+  }
+  

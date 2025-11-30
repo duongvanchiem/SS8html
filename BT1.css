@@ -1,0 +1,23 @@
+.blog-section {
+    display: flex;
+    gap: 40px;
+    padding: 40px;
+  }
+  
+  .blog-card {
+    width: 50%;
+    text-align: center;
+  }
+  
+  .blog-card img {
+    width: 50%;
+    border-radius: 5px;
+  }
+  
+  .blog-card button {
+    margin-top: 20px;
+    padding: 10px 25px;
+    background: transparent;
+    border: 1px solid #000;
+    cursor: pointer;
+  }
